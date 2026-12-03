@@ -1,6 +1,6 @@
 cask "logsquirl" do
-  version "26.10.0"
-  sha256 "c8f8c9e2fe5b0aabeeef8c60fec2c8e6ec0c8e37db428150542280ac363117d4"
+  version "26.12.1"
+  sha256 "07e1d6b8e5d410b2dae7634798c18d4fa19e588e784c5b06cf3ae223957d35dd"
 
   url "https://github.com/64x-lunicorn/LogSquirl/releases/download/v#{version}/logsquirl-mac-arm64.dmg"
   name "LogSquirl"
